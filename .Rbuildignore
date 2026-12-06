@@ -1,0 +1,5 @@
+^\.readthedocs\.yaml$
+^mkdocs\.yml$
+^docs$
+^site$
+^LICENSE\.md$

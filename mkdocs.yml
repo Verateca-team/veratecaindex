@@ -1,0 +1,4 @@
+site_name: The Verateca Table — Periodic Table of Supplements
+site_description: Documentation for the veratecaindex R package and its English ingredient index.
+nav:
+  - Ingredient index: index.md

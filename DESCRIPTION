@@ -1,0 +1,12 @@
+Package: veratecaindex
+Type: Package
+Title: The Verateca Table — Periodic Table of Supplements
+Version: 0.1.0
+Authors@R: person("Verateca", email = "info@verateca.com", role = c("aut", "cre"))
+Description: An English ingredient index for The Verateca Table, a periodic table
+    of supplements. Returns the full or short index from General Edition 1.0.
+    Includes an ingredient identifier, table number, name, and group for each entry.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: utils
+URL: https://verateca.com/ingredients/table, https://doi.org/10.5281/zenodo.24544456
